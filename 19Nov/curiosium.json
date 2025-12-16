@@ -1,0 +1,238 @@
+[
+  {
+    "title": "Curiosium Bukit Timah Road",
+    "organiser": "Curiosium",
+    "blurb": "Play-and-learn destination with interactive stations.",
+    "description": "Curiosium is a play-and-learn destination where curiosity comes alive. It features 10 interactive stations where kids and adults can paint a life-size dinosaur, build with giant yellow foam blocks, explore the magic of light, experiment with slime, and reimagine LEGO creations. Every visit includes a Curio-Capsule Workshop, a hands-on activity with a take-home item. With workshops changing every week, no two visits are ever the same. Located at Bukit Timah Road, Curiosium is the perfect place for families to learn, play, and make lasting memories together.",
+    "guid": "https://www.curiosium.asia/about",
+    "activity_or_event": "activity",
+    "url": "https://www.curiosium.asia",
+    "price_display_teaser": "From $28",
+    "is_free": false,
+    "price_display": "$28",
+    "price": 0.0,
+    "min_price": "28",
+    "max_price": "28",
+    "age_group_display": "16 years old and below",
+    "min_age": 0.0,
+    "max_age": 16.0,
+    "datetime_display_teaser": "Available daily",
+    "datetime_display": "Weekdays: 5pm - 8pm, Weekend: 9am - 8pm",
+    "start_datetime": "1970-01-01T00:00:00",
+    "end_datetime": "2099-12-31T23:59:00",
+    "venue_name": "Curiosium Bukit Timah Road",
+    "address_display": "887 Bukit Timah Rd, Singapore 279896",
+    "label_tag": "",
+    "keyword_tag": "play, learn, interactive",
+    "categories": [
+      "Attraction",
+      "Indoor Playground"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_91d251e331054b058d7978106fe179ac~mv2.jpg",
+        "filename": "Curiosium_Bukit_Timah_Road_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Bukit_Timah_Road_1.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_1aa1c0ad7d15447d8c299fcdbb3777ac~mv2.jpg",
+        "filename": "Curiosium_Bukit_Timah_Road_2.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Bukit_Timah_Road_2.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_970a70813d294d39b9b757d8d9ce65aa~mv2.jpg",
+        "filename": "Curiosium_Bukit_Timah_Road_3.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Bukit_Timah_Road_3.jpg",
+        "source_credit": "curiosium"
+      }
+    ],
+    "id": 742.0,
+    "longitude": 103.7909131,
+    "latitude": 1.3326943999999998,
+    "planning_area": "Bukit Timah",
+    "region": "Central Region",
+    "checked": true
+  },
+  {
+    "title": "Curiosium Goldhill Plaza",
+    "organiser": "Curiosium",
+    "blurb": "Play-and-learn destination with interactive stations.",
+    "description": "Curiosium is a play-and-learn destination where curiosity comes alive. It features 10 interactive stations where kids and adults can paint a life-size dinosaur, build with giant yellow foam blocks, explore the magic of light, experiment with slime, and reimagine LEGO creations. Every visit includes a Curio-Capsule Workshop, a hands-on activity with a take-home item. With workshops changing every week, no two visits are ever the same. Located at Goldhill Plaza, Curiosium is the perfect place for families to learn, play, and make lasting memories together.",
+    "guid": "https://www.curiosium.asia/about",
+    "activity_or_event": "activity",
+    "url": "https://www.curiosium.asia",
+    "price_display_teaser": "From $28",
+    "is_free": false,
+    "price_display": "$28",
+    "price": 0.0,
+    "min_price": "28",
+    "max_price": "28",
+    "age_group_display": "16 years old and below",
+    "min_age": 0.0,
+    "max_age": 16.0,
+    "datetime_display_teaser": "Available daily",
+    "datetime_display": "Weekdays: 5pm - 8pm, Weekends: 9am - 8pm",
+    "start_datetime": "1970-01-01T00:00:00",
+    "end_datetime": "2099-12-31T23:59:00",
+    "venue_name": "Curiosium Goldhill Plaza",
+    "address_display": "1 Goldhill Plaza, #02-23, Singapore 308900",
+    "label_tag": "",
+    "keyword_tag": "play, learn, interactive, family",
+    "categories": [
+      "Attraction",
+      "Indoor Playground"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_970a70813d294d39b9b757d8d9ce65aa~mv2.jpg",
+        "filename": "Curiosium_Goldhill_Plaza_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Goldhill_Plaza_1.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_1aa1c0ad7d15447d8c299fcdbb3777ac~mv2.jpg",
+        "filename": "Curiosium_Goldhill_Plaza_2.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Goldhill_Plaza_2.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_91d251e331054b058d7978106fe179ac~mv2.jpg",
+        "filename": "Curiosium_Goldhill_Plaza_3.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Goldhill_Plaza_3.jpg",
+        "source_credit": "curiosium"
+      }
+    ],
+    "id": 743.0,
+    "longitude": 103.84289129999999,
+    "latitude": 1.3179367,
+    "planning_area": "Novena",
+    "region": "Central Region",
+    "checked": true
+  },
+  {
+    "title": "Curiosium Mohamed Sultan",
+    "organiser": "Curiosium",
+    "blurb": "Play-and-learn destination with interactive stations.",
+    "description": "Curiosium is a play-and-learn destination where curiosity comes alive. It features 10 interactive stations where kids and adults can paint a life-size dinosaur, build with giant yellow foam blocks, explore the magic of light, experiment with slime, and reimagine LEGO creations. Every visit includes a Curio-Capsule Workshop, a hands-on activity with a take-home item. With workshops changing every week, no two visits are ever the same. Located at Mohamed Sultan, Curiosium is the perfect place for families to learn, play, and make lasting memories together.",
+    "guid": "https://www.curiosium.asia/about",
+    "activity_or_event": "activity",
+    "url": "https://www.curiosium.asia/about",
+    "price_display_teaser": "From $28",
+    "is_free": false,
+    "price_display": "$28",
+    "price": 0.0,
+    "min_price": "28",
+    "max_price": "28",
+    "age_group_display": "16 years old and below",
+    "min_age": 0.0,
+    "max_age": 16.0,
+    "datetime_display_teaser": "Available daily",
+    "datetime_display": "Weekdays: 5pm - 8pm, Weekends: 9am - 8pm",
+    "start_datetime": "2025-11-25T17:00:00",
+    "end_datetime": "2099-12-31T23:59:00",
+    "venue_name": "Curiosium Mohamed Sultan",
+    "address_display": "1 Goldhill Plaza, #02-23, Singapore 308900",
+    "label_tag": "",
+    "keyword_tag": "play, learn, interactive, family",
+    "categories": [
+      "Attraction",
+      "Indoor Playground"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_1aa1c0ad7d15447d8c299fcdbb3777ac~mv2.jpg",
+        "filename": "Curiosium_Mohamed_Sultan_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Mohamed_Sultan_1.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_970a70813d294d39b9b757d8d9ce65aa~mv2.jpg",
+        "filename": "Curiosium_Mohamed_Sultan_2.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Mohamed_Sultan_2.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_91d251e331054b058d7978106fe179ac~mv2.jpg",
+        "filename": "Curiosium_Mohamed_Sultan_3.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Mohamed_Sultan_3.jpg",
+        "source_credit": "curiosium"
+      }
+    ],
+    "id": 744.0,
+    "longitude": 103.84289129999999,
+    "latitude": 1.3179367,
+    "planning_area": "Novena",
+    "region": "Central Region",
+    "checked": true
+  },
+  {
+    "title": "Curiosium Joo Chiat",
+    "organiser": "Curiosium",
+    "blurb": "Play-and-learn destination with interactive stations.",
+    "description": "Curiosium is a play-and-learn destination where curiosity comes alive. It features 10 interactive stations where kids and adults can paint a life-size dinosaur, build with giant yellow foam blocks, explore the magic of light, experiment with slime, and reimagine LEGO creations. Every visit includes a Curio-Capsule Workshop, a hands-on activity with a take-home item. With workshops changing every week, no two visits are ever the same. Located at Joo Chiat, Curiosium is the perfect place for families to learn, play, and make lasting memories together.",
+    "guid": "https://www.curiosium.asia/about",
+    "activity_or_event": "activity",
+    "url": "https://www.curiosium.asia/about",
+    "price_display_teaser": "From $28",
+    "is_free": false,
+    "price_display": "$28",
+    "price": 0.0,
+    "min_price": "28",
+    "max_price": "28",
+    "age_group_display": "16 years old and below",
+    "min_age": 0.0,
+    "max_age": 16.0,
+    "datetime_display_teaser": "Available daily",
+    "datetime_display": "Weekdays: 5pm - 8pm, Weekends: 9am -8pm",
+    "start_datetime": "2025-11-20T17:00:00",
+    "end_datetime": "2099-12-31T23:59:00",
+    "venue_name": "Curiosium Joo Chiat",
+    "address_display": "1 Goldhill Plaza, #02-23, Singapore 308900",
+    "label_tag": "",
+    "keyword_tag": "play, learn, interactive, family",
+    "categories": [
+      "Attraction",
+      "Indoor Playground"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_91d251e331054b058d7978106fe179ac~mv2.jpg",
+        "filename": "Curiosium_Joo_Chiat_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Joo_Chiat_1.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_970a70813d294d39b9b757d8d9ce65aa~mv2.jpg",
+        "filename": "Curiosium_Joo_Chiat_2.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Joo_Chiat_2.jpg",
+        "source_credit": "curiosium"
+      },
+      {
+        "url": "",
+        "original_url": "https://static.wixstatic.com/media/fd9976_1aa1c0ad7d15447d8c299fcdbb3777ac~mv2.jpg",
+        "filename": "Curiosium_Joo_Chiat_3.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Curiosium_Joo_Chiat_3.jpg",
+        "source_credit": "curiosium"
+      }
+    ],
+    "id": 745.0,
+    "longitude": 103.84289129999999,
+    "latitude": 1.3179367,
+    "planning_area": "Novena",
+    "region": "Central Region",
+    "checked": true
+  }
+]

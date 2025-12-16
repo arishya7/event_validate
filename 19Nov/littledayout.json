@@ -1,0 +1,46 @@
+[
+  {
+    "title": "UE Square Cosmic Space Expedition",
+    "organiser": "UE Square",
+    "blurb": "Interstellar playground for a cosmic adventure.",
+    "description": "Blast off to a galaxy of fun at UE Square's Cosmic Space Expedition. Kids can journey through interstellar space, intercept asteroids, take aim at UFOs, and more. Enjoy Space Training Activities, including a Spacecraft Ride, Outer Space Bouncy, Asteroid Shootout, and UFO Strike. Send wishes to Santa through the Rocketship Post Box. Participate in space-themed workshops like Rocket Ship Painting, Galaxy Charm Bracelet, and Space Helmet Mask. Enjoy stage programmes, Professor Messy’s Science Show, Space Beat drum performance, and Astronaut Meet & Greet. Join the cosmic adventure at UE Square.",
+    "guid": "https://www.littledayout.com/ue-square-cosmic-space-expedition/",
+    "activity_or_event": "activity",
+    "url": "https://www.facebook.com/UESquare/posts/-cosmic-space-expedition-ue-square-mall-%F0%9D%90%85%F0%9D%90%91%F0%9D%90%84%F0%9D%90%84-%F0%9D%90%84%F0%9D%90%95%F0%9D%90%84%F0%9D%90%8D%F0%9D%90%93-%F0%9D%90%85%F0%9D%90%8E%F0%9D%90%91-%F0%9D%90%8A%F0%9D%90%88%F0%9D%90%83%F0%9D%90%92-6-december-2025-satu/1325690526235635/",
+    "price_display_teaser": "Free",
+    "is_free": true,
+    "price_display": "Free",
+    "price": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "age_group_display": "3 to 12 years old",
+    "min_age": 3.0,
+    "max_age": 12.0,
+    "datetime_display_teaser": "06 Dec",
+    "datetime_display": "06 December 2025, 12pm to 5 pm",
+    "start_datetime": "2025-12-06T12:00:00",
+    "end_datetime": "2025-12-06T17:00:00",
+    "venue_name": "UE Square",
+    "address_display": "81 Clemenceau Ave, Singapore 239917",
+    "label_tag": "",
+    "keyword_tag": "Space, Kids, Adventure, Workshop, cosmic, bouncy castle, Astronaut ",
+    "categories": [
+      "Mall related"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://www.facebook.com/photo?fbid=1325688519569169&set=a.494874669317229",
+        "filename": "UE_Square_Cosmic_Space_Expedition_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/UE_Square_Cosmic_Space_Expedition_1.jpg",
+        "source_credit": "UE Square"
+      }
+    ],
+    "id": 788.0,
+    "longitude": 103.8426697,
+    "latitude": 1.2921679,
+    "planning_area": "Singapore River",
+    "region": "Central Region",
+    "checked": true
+  }
+]

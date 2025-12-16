@@ -1,0 +1,47 @@
+[
+  {
+    "title": "LINE FRIENDS minini Playland @ NEX",
+    "organiser": "NEX",
+    "blurb": "Enjoy a fun play experience with LINE FRIENDS.",
+    "description": "Redeem a LINE FRIENDS minini 45-minute Play Pass when you spend a minimum of $50 at selected participating stores. Each Play Pass admits 1 child (below 12 years old) and 1 accompanying adult only. Children must be between 90cm and 150cm in height to use the slide. Both child and adult are required to bring and wear their own anti-slip socks before entering the play area.",
+    "guid": "https://www.nex.com.sg/NexBuzz/0bqZoP6X46zroWDEJGApNw_3d_3d?Title=LINE+FRIENDS+MININI+MANIA+%40+NEX+%2814+NOV+-+31+DEC+2025%29",
+    "activity_or_event": "activity",
+    "url": "https://www.nex.com.sg/NexBuzz/0bqZoP6X46zroWDEJGApNw_3d_3d?Title=LINE+FRIENDS+MININI+MANIA+%40+NEX+%2814+NOV+-+31+DEC+2025%29",
+    "price_display_teaser": "From $50",
+    "is_free": false,
+    "price_display": "$50 spend at participating stores to redeem play pass",
+    "price": 50.0,
+    "min_price": 50.0,
+    "max_price": 50.0,
+    "age_group_display": "12 years old and below",
+    "min_age": 0.0,
+    "max_age": 12.0,
+    "datetime_display_teaser": "17 Nov - 07 Dec",
+    "datetime_display": "17 November - 07 December 2025, 11am - 9pm",
+    "start_datetime": "2025-11-17T11:00:00",
+    "end_datetime": "2025-12-07T21:00:00",
+    "venue_name": "NEX Atrium, L1",
+    "address_display": "Serangoon Central, 23, Singapore 556083",
+    "label_tag": "",
+    "keyword_tag": "Playland, LINE FRIENDS, minini, NEX, kids, bouncy castle",
+    "categories": [
+      "Indoor Playground",
+      "Mall related"
+    ],
+    "images": [
+      {
+        "url": "https://www.nex.com.sg/resources/medias/62986c41f2e549a288f9bc05e5dfef8d.jpg",
+        "original_url": "https://www.nex.com.sg/resources/medias/62986c41f2e549a288f9bc05e5dfef8d.jpg",
+        "filename": "LINE_FRIENDS_minini_Playland___NEX_1.jpg",
+        "local_path": "events_output/19Nov/images/LINE_FRIENDS_minini_Playland___NEX_1.jpg",
+        "source_credit": "NEX"
+      }
+    ],
+    "id": 755.0,
+    "longitude": 103.8720247,
+    "latitude": 1.3507155,
+    "planning_area": "Serangoon",
+    "region": "North-East Region",
+    "checked": true
+  }
+]

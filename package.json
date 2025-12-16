@@ -2,15 +2,22 @@
   "name": "csv-validator",
   "version": "1.0.0",
   "description": "A Node.js script to parse and validate CSV files",
+  "keywords": [
+    "csv",
+    "validation",
+    "parser"
+  ],
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
   "main": "validate-csv.js",
   "scripts": {
     "start": "node validate-csv.js",
+    "validate-json": "node validate-json.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
     "csv": "^6.3.10"
   },
-  "keywords": ["csv", "validation", "parser"],
-  "author": "",
-  "license": "ISC"
+  "devDependencies": {}
 }

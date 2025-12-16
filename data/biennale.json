@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Gallery Children’s Biennale 2025 Exhibition",
+    "organiser": "National Gallery Singapore",
+    "blurb": "Inspiring young minds with art since 2017.",
+    "description": "The Gallery Children's Biennale has been one of National Gallery Singapore’s signature events since 2017, embodying the Gallery's commitment to inspire young and curious minds with art. It aims to explore the many ways that children can learn and play while engaging more with the world around them. The Biennale is committed to providing an inclusive experience for all, with wheelchair accessibility via a wheelchair-friendly route that connects all the artworks. Most artworks have step-free access and are wheelchair accessible, except for Fantasy due to the cushioned flooring, which can still be viewed from the entrance. Stroller parking is available in designated areas around the installations.",
+    "guid": "https://www.nationalgallery.sg/sg/en/exhibitions/gallery-childrens-biennale.html#artworks",
+    "activity_or_event": "event",
+    "url": "https://www.nationalgallery.sg/sg/en/exhibitions/gallery-childrens-biennale.htm",
+    "price_display_teaser": "Free",
+    "is_free": true,
+    "price_display": "Free",
+    "price": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "age_group_display": "Suitable for all ages",
+    "min_age": 0.0,
+    "max_age": 99.0,
+    "datetime_display_teaser": "31 May - 29 Mar",
+    "datetime_display": "31 May 2025 - 29 March 2026, 10am - 7pm",
+    "start_datetime": "2025-05-31T10:00:00",
+    "end_datetime": "2026-03-29T19:00:00",
+    "venue_name": "National Gallery Singapore",
+    "address_display": "Singapore 178957",
+    "label_tag": "",
+    "keyword_tag": "museum, interactive, play",
+    "categories": [
+      "Attraction"
+    ],
+    "images": [
+      {
+        "url": "https://www.nationalgallery.sg/content/dam/whats-on/festivals/gcb-2025/GCB2025-masthead-d.webp",
+        "original_url": "https://www.nationalgallery.sg/content/dam/whats-on/festivals/gcb-2025/GCB2025-masthead-d.webp",
+        "filename": "Gallery_Children_s_Biennale_2025_Exhibition_1.jpg",
+        "local_path": "events_output/19Nov/images/Gallery_Children_s_Biennale_2025_Exhibition_1.jpg",
+        "source_credit": "National Gallery Singapore"
+      },
+      {
+        "url": "",
+        "original_url": "",
+        "filename": "Gallery_Children_s_Biennale_2025_Exhibition_2.jpeg",
+        "local_path": "events_output/19Nov/images/Gallery_Children_s_Biennale_2025_Exhibition_2.jpeg",
+        "source_credit": "User Upload"
+      },
+      {
+        "url": "",
+        "original_url": "",
+        "filename": "Gallery_Children_s_Biennale_2025_Exhibition_3.jpeg",
+        "local_path": "events_output/19Nov/images/Gallery_Children_s_Biennale_2025_Exhibition_3.jpeg",
+        "source_credit": "User Upload"
+      },
+      {
+        "url": "",
+        "original_url": "",
+        "filename": "Gallery_Children_s_Biennale_2025_Exhibition_4.jpeg",
+        "local_path": "events_output/19Nov/images/Gallery_Children_s_Biennale_2025_Exhibition_4.jpeg",
+        "source_credit": "User Upload"
+      },
+      {
+        "url": "",
+        "original_url": "",
+        "filename": "Gallery_Children_s_Biennale_2025_Exhibition_5.jpeg",
+        "local_path": "events_output/19Nov/images/Gallery_Children_s_Biennale_2025_Exhibition_5.jpeg",
+        "source_credit": "User Upload"
+      }
+    ],
+    "id": 822.0,
+    "longitude": 103.85151669999999,
+    "latitude": 1.2902217,
+    "planning_area": "Downtown Core",
+    "region": "Central Region",
+    "checked": true
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "title": "The Nutcracker Christmas at Marina Bay Sands",
+    "organiser": "Marina Bay Sands",
+    "blurb": "Reimagine a holiday season of wonder and awe.",
+    "description": "This Christmas, Marina Bay Sands invites you to reimagine a holiday season of wonder and awe. Delight in festive hospitality extending to every inch of the resort, from exclusive dining to immersive play and iconic stays. At the stroke of midnight, a certain magic whisks through the air. An assembly of nutcracker butlers awakens, determined to fulfil their special mission. Noel the nutcracker butler grows from toy to larger than life, dedicated to reigniting joy for the season. Through a thousand small, thoughtful gestures over silent night, he strives to set our inner dreams alight.",
+    "guid": "https://www.marinabaysands.com/campaign/christmas.html",
+    "activity_or_event": "activity",
+    "url": "https://www.marinabaysands.com/campaign/christmas.html",
+    "price_display_teaser": "Free",
+    "is_free": true,
+    "price_display": "Free",
+    "price": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "age_group_display": "Suitable for all ages",
+    "min_age": 0.0,
+    "max_age": 99.0,
+    "datetime_display_teaser": "08 Nov - 29 Dec",
+    "datetime_display": "08 Nov - 29 Dec, 11am - 10pm",
+    "start_datetime": "2025-11-08T11:00:00",
+    "end_datetime": "2025-12-29T22:00:00",
+    "venue_name": "Marina Bay Sands",
+    "address_display": "10 Bayfront Ave, Singapore 018956",
+    "label_tag": "",
+    "keyword_tag": "Christmas, Nutcracker, xmas, festive, lights",
+    "categories": [
+      "Attraction",
+      "Mall related"
+    ],
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://www.marinabaysands.com/campaign/christmas.html",
+        "filename": "The_Nutcracker_Christmas_at_Marina_Bay_Sands_1.jpeg",
+        "local_path": "events_output/19Nov/images/user_uploads/The_Nutcracker_Christmas_at_Marina_Bay_Sands_1.jpeg",
+        "source_credit": "mbs"
+      },
+      {
+        "url": "",
+        "original_url": "https://www.marinabaysands.com/campaign/christmas.html",
+        "filename": "The_Nutcracker_Christmas_at_Marina_Bay_Sands_2.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/The_Nutcracker_Christmas_at_Marina_Bay_Sands_2.jpg",
+        "source_credit": "mbs"
+      },
+      {
+        "url": "",
+        "original_url": "https://www.marinabaysands.com/campaign/christmas.html",
+        "filename": "The_Nutcracker_Christmas_at_Marina_Bay_Sands_3.jpeg",
+        "local_path": "events_output/19Nov/images/user_uploads/The_Nutcracker_Christmas_at_Marina_Bay_Sands_3.jpeg",
+        "source_credit": "mbs"
+      },
+      {
+        "url": "",
+        "original_url": "https://www.marinabaysands.com/campaign/christmas.html",
+        "filename": "The_Nutcracker_Christmas_at_Marina_Bay_Sands_4.jpeg",
+        "local_path": "events_output/19Nov/images/user_uploads/The_Nutcracker_Christmas_at_Marina_Bay_Sands_4.jpeg",
+        "source_credit": "mbs"
+      }
+    ],
+    "id": 817.0,
+    "longitude": 103.8591065,
+    "latitude": 1.2837574999999999,
+    "planning_area": "Downtown Core",
+    "region": "Central Region",
+    "checked": true
+  }
+]

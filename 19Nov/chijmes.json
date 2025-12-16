@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Snowfall Spectacle at CHIJMES",
+    "organiser": "CHIJMES",
+    "blurb": "Experience falling snow this festive season.",
+    "description": "Experience the enchantment of Christmas with falling snow this festive season at Mini Lawn. Snowfall duration lasts for 10 minutes with 30 minutes interval. Enjoy the magical atmosphere and create unforgettable memories with your loved ones. This family-friendly spectacle is perfect for all ages, offering a delightful and immersive Christmas experience. Capture the perfect holiday photos and embrace the festive spirit at CHIJMES.",
+    "guid": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+    "activity_or_event": "activity",
+    "url": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+    "price_display_teaser": "Free",
+    "is_free": true,
+    "price_display": "Free",
+    "price": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "age_group_display": "Suitable for all ages",
+    "min_age": 0.0,
+    "max_age": 99.0,
+    "datetime_display_teaser": "14 Nov - 31 Dec",
+    "datetime_display": "14 November - 31 December 2025, 7pm - 9pm (Snowfall duration lasts for 10 minutes with 30 minutes interval)",
+    "start_datetime": "1970-01-01T00:00:00",
+    "end_datetime": "2099-12-31T23:59:00",
+    "venue_name": "CHIJMES Mini Lawn",
+    "address_display": "30 Victoria St, Singapore 187996",
+    "categories": [
+      "Attraction",
+      "Mall related"
+    ],
+    "keyword_tag": "Christmas, snowfall, festive, xmas, snow",
+    "label_tag": "",
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+        "filename": "Snowfall_Spectacle_at_CHIJMES_1.png",
+        "local_path": "events_output/19Nov/images/user_uploads/Snowfall_Spectacle_at_CHIJMES_1.png",
+        "source_credit": "chijmes"
+      }
+    ],
+    "id": 757.0,
+    "longitude": 103.8517863,
+    "latitude": 1.2952922999999998,
+    "planning_area": "Downtown Core",
+    "region": "Central Region",
+    "checked": true
+  },
+  {
+    "title": "Symphony of Lights at CHIJMES Hall",
+    "organiser": "CHIJMES",
+    "blurb": "Be mesmerised by Christmas light projections.",
+    "description": "Be mesmerised by classic Christmas light projections on the iconic CHIJMES Hall façade. The Projection Mapping duration is for 10 minutes, with every 30 minutes of interval. This stunning visual display is a perfect way to immerse yourself in the festive spirit and create lasting memories with family and friends. Enjoy the enchanting atmosphere and capture the magic of Christmas at CHIJMES.",
+    "guid": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+    "activity_or_event": "activity",
+    "url": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+    "price_display_teaser": "Free",
+    "is_free": true,
+    "price_display": "Free",
+    "price": 0.0,
+    "min_price": 0.0,
+    "max_price": 0.0,
+    "age_group_display": "Suitable for all ages",
+    "min_age": 0.0,
+    "max_age": 99.0,
+    "datetime_display_teaser": "05 Dec - 31 Dec",
+    "datetime_display": "05 December - 31 December 2025, 7pm -10pm (Projection Mapping duration for 10 minutes, every 30 minutes of interval)",
+    "start_datetime": "2025-12-05T19:00:00",
+    "end_datetime": "2025-12-31T22:00:00",
+    "venue_name": "CHIJMES Hall",
+    "address_display": "30 Victoria St, #01-28 CHIJMES, Singapore 187996",
+    "categories": [
+      "Attraction",
+      "Mall related"
+    ],
+    "keyword_tag": "Christmas, lights, festive, xmas",
+    "label_tag": "",
+    "images": [
+      {
+        "url": "",
+        "original_url": "https://chijmes.com.sg/happenings/christmas-enchantment-at-capitol-singapore-chijmes/",
+        "filename": "Symphony_of_Lights_at_CHIJMES_Hall_1.jpg",
+        "local_path": "events_output/19Nov/images/user_uploads/Symphony_of_Lights_at_CHIJMES_Hall_1.jpg",
+        "source_credit": "chijmes"
+      }
+    ],
+    "id": 758.0,
+    "longitude": 103.85188009999999,
+    "latitude": 1.2952004,
+    "planning_area": "Downtown Core",
+    "region": "Central Region",
+    "checked": true
+  }
+]
